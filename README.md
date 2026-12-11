@@ -18,3 +18,7 @@
 ## مُشاهده پروژه
 
 https://samira3afari.github.io/introductionCard/
+
+## وضعیت پروژه
+
+این پروژه در حال توسعه و بهبود است.
